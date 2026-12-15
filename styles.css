@@ -126,38 +126,48 @@ header {
 
 /* Hero Section */
 .hero {
-    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
-    color: white;
-    padding: 4rem 20px;
-    text-align: center;
+    background-color: var(--bg-alt);
+    padding: 3.5rem 20px;
+}
+
+.hero-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    align-items: center;
 }
 
 .hero-photo {
     display: block;
     width: 100%;
-    max-width: 1000px;
     height: auto;
-    margin: 3rem auto 0;
     border-radius: 10px;
-    box-shadow: 0 8px 24px rgba(0,0,0,0.3);
+    box-shadow: var(--shadow);
 }
 
 .hero-content h2 {
-    font-size: 3.25rem;
+    font-size: 2.75rem;
     margin-bottom: 1rem;
+    color: var(--text-color);
 }
 
 .hero-content p {
-    font-size: 1.25rem;
+    font-size: 1.2rem;
     margin-bottom: 2rem;
-    opacity: 0.95;
+    color: var(--text-light);
 }
 
 .hero-buttons {
     display: flex;
     gap: 1rem;
-    justify-content: center;
     flex-wrap: wrap;
+}
+
+.hero .btn-secondary {
+    box-shadow: inset 0 0 0 1px var(--primary-color);
 }
 
 /* Buttons */
@@ -493,6 +503,21 @@ footer {
         display: flex;
     }
     
+    .hero {
+        padding: 2.5rem 20px;
+    }
+
+    .hero-inner {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+        padding: 0;
+        text-align: center;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
     .hero-content h2 {
         font-size: 2.25rem;
     }
