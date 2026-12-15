@@ -30,6 +30,8 @@
 
 html {
     scroll-behavior: smooth;
+    /* Keep the top of a section below the sticky header after a jump. */
+    scroll-padding-top: 3.75rem;
 }
 
 h1, h2, h3 {
@@ -505,6 +507,10 @@ footer {
 
 /* Responsive Design */
 @media (max-width: 768px) {
+    html {
+        scroll-padding-top: 4.625rem;
+    }
+
     .nav-links {
         display: none;
         position: absolute;
