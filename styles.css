@@ -295,8 +295,12 @@ header {
     color: var(--text-light);
 }
 
-#paypal-button-container {
-    margin: 1rem 0;
+.donate-qr {
+    display: block;
+    width: 100%;
+    max-width: 220px;
+    height: auto;
+    margin: 0 auto 1.5rem;
 }
 
 .tax-info {

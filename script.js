@@ -50,24 +50,3 @@ window.addEventListener('scroll', function() {
         header.style.boxShadow = '0 2px 8px rgba(0,0,0,0.1)';
     }
 });
-
-// PayPal Integration (if you want to use PayPal SDK instead of button link)
-// Uncomment and configure if you want to use the PayPal JavaScript SDK
-/*
-paypal.Buttons({
-    createOrder: function(data, actions) {
-        return actions.order.create({
-            purchase_units: [{
-                amount: {
-                    value: '10.00' // Default amount, user can change
-                }
-            }]
-        });
-    },
-    onApprove: function(data, actions) {
-        return actions.order.capture().then(function(details) {
-            alert('Thank you for your donation, ' + details.payer.name.given_name + '!');
-        });
-    }
-}).render('#paypal-button-container');
-*/
