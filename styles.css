@@ -1,3 +1,12 @@
+/* Lora is the heading font. The license is the SIL Open Font License. */
+@font-face {
+    font-family: 'Lora';
+    src: url('fonts/lora-latin-wght-normal.woff2') format('woff2');
+    font-weight: 400 700;
+    font-style: normal;
+    font-display: swap;
+}
+
 /* Reset and Base Styles */
 * {
     margin: 0;
@@ -16,14 +25,24 @@
     --bg-alt: #F0F8F8;
     --border-color: #D1E7E7;
     --shadow: 0 2px 8px rgba(0,139,139,0.15);
+    --font-heading: 'Lora', Georgia, 'Times New Roman', serif;
 }
 
 html {
     scroll-behavior: smooth;
 }
 
+h1, h2, h3 {
+    font-family: var(--font-heading);
+    font-weight: 600;
+    line-height: 1.2;
+    letter-spacing: -0.01em;
+    text-wrap: balance;
+}
+
 body {
     font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+    font-size: 1.0625rem;
     line-height: 1.6;
     color: var(--text-color);
     background-color: var(--bg-color);
@@ -56,7 +75,6 @@ header {
 .logo {
     font-size: 1.5rem;
     color: var(--primary-color);
-    font-weight: 700;
 }
 
 .nav-links {
@@ -125,9 +143,8 @@ header {
 }
 
 .hero-content h2 {
-    font-size: 3rem;
+    font-size: 3.25rem;
     margin-bottom: 1rem;
-    font-weight: 700;
 }
 
 .hero-content p {
@@ -186,14 +203,14 @@ header {
 }
 
 .section h2 {
-    font-size: 2.5rem;
+    font-size: 2.25rem;
     margin-bottom: 1.5rem;
     color: var(--primary-color);
     text-align: center;
 }
 
 .section h3 {
-    font-size: 1.75rem;
+    font-size: 1.375rem;
     margin-bottom: 1rem;
     color: var(--primary-color);
 }
@@ -201,7 +218,14 @@ header {
 .section p {
     margin-bottom: 1rem;
     color: var(--text-light);
-    line-height: 1.8;
+    line-height: 1.7;
+}
+
+/* Keep the lines of body text to a length that is easy to read. */
+.section > .container > p {
+    max-width: 44rem;
+    margin-left: auto;
+    margin-right: auto;
 }
 
 /* Rehearsals Section */
@@ -470,7 +494,7 @@ footer {
     }
     
     .hero-content h2 {
-        font-size: 2rem;
+        font-size: 2.25rem;
     }
     
     .hero-content p {
@@ -478,7 +502,7 @@ footer {
     }
     
     .section h2 {
-        font-size: 2rem;
+        font-size: 1.875rem;
     }
 }
 
