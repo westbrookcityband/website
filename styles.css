@@ -251,6 +251,28 @@ header {
     margin-bottom: 0.5rem;
 }
 
+.rehearsal-info {
+    display: grid;
+    grid-template-columns: 1fr 340px;
+    gap: 2rem;
+    align-items: center;
+}
+
+.rehearsal-map iframe {
+    display: block;
+    width: 100%;
+    height: 220px;
+    border: 1px solid var(--border-color);
+    border-radius: 5px;
+}
+
+.rehearsal-map a {
+    display: inline-block;
+    margin-top: 0.5rem;
+    font-size: 0.9rem;
+    color: var(--primary-color);
+}
+
 /* Media Section */
 .media-grid {
     display: grid;
@@ -505,6 +527,11 @@ footer {
     
     .hero {
         padding: 2.5rem 20px;
+    }
+
+    .rehearsal-info {
+        grid-template-columns: 1fr;
+        padding: 1.5rem;
     }
 
     .hero-inner {
